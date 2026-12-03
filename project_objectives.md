@@ -64,7 +64,7 @@ Secondary outcomes: length of stay (as an outcome only). In-hospital death as a 
 | Mortality model | Descriptive only | 46 deaths |
 | Region analysis if time allows | Planned, by Public Health Region | Counties are too small |
 
-## Preprocessing status (Member 1)
+## Preprocessing status Sandra
 
 Done:
 - 29 comorbidity flags from all diagnosis codes, in two versions (anywhere and present on admission), plus counts. See decisions.md section 7.

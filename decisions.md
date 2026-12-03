@@ -1,6 +1,6 @@
 # Decisions log: data acquisition and preprocessing
 
-Owner: Member 1 (data acquisition and preprocessing). Notebook: notebooks/Texas_PUDF_Delivery_SMM_2019_2020.ipynb
+Owner: Sandra (data acquisition and preprocessing). Notebook: notebooks/Texas_PUDF_Delivery_SMM_2019_2020.ipynb
 
 Data source: Texas Health Care Information Collection (THCIC), Texas Department of State Health Services (DSHS), Texas Inpatient Public Use Data File, 1Q2019 to 4Q2020. Cite DSHS in every report. The data stay outside this repo (Data Use Agreement).
 
